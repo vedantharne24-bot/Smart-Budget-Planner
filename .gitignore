@@ -1,0 +1,13 @@
+# Ignore Node Modules (Heavy library files)
+node_modules/
+server/node_modules/
+
+# Ignore Environment Variables (Secrets and Passwords)
+.env
+server/.env
+
+# Ignore Angular build files
+admin-dashboard/dist/
+admin-dashboard/tmp/
+admin-dashboard/out-tsc/
+admin-dashboard/bazel-out/
